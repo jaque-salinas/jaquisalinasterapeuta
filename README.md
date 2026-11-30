@@ -22,3 +22,12 @@ Sitio en GitHub Pages: https://tec-girl.github.io/jaquisalinasterapeuta.github.i
 - Revisa y ajusta el texto “Sobre mí” con tu biografía real.
 
 Colores principales: azul cielo (#4FC3F7), verde agua (#26A69A), rosa (#EC407A).
+
+
+## Contribuidores
+
+- [@jaque-salinas](https://github.com/jaque-salinas) — mantenedora del fork
+- [@psehgaft](https://github.com/psehgaft) — contribuidor
+- [@san985tos](https://github.com/san985tos) — contribuidor
+- [@frankjunker87-arch](https://github.com/frankjunker87-arch) — contribuidor
+- [@tec-girl](https://github.com/tec-girl) — contribuidora
