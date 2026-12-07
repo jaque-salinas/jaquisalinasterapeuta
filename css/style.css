@@ -461,3 +461,7 @@ a, button, .btn, .nav a, .service-card, .quote-item {
 .quotes-list::-webkit-scrollbar-thumb { background: #4FC3F7; border-radius: 3px; }
 
 img { max-width: 100%; height: auto; }
+
+/* Frase motivacional bajo la foto de Sobre mí */
+.about-photo-wrap { text-align: center; max-width: 200px; }
+.photo-quote { font-style: italic; font-size: .88rem; color: #01579B; margin-top: .7rem; line-height: 1.45; }
