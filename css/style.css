@@ -498,3 +498,20 @@ img { max-width: 100%; height: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- Selector de idioma ES · EN · DE · PT · ZH ---------- */
+.lang-switch { display: inline-flex; gap: 0.3rem; align-items: center; margin-left: 0.35rem; }
+.lang-switch button {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  color: #fff;
+  font-family: var(--font-main);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.32rem 0.55rem;
+  border-radius: 999px;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+}
+.lang-switch button:hover { background: rgba(255, 255, 255, 0.32); }
+.lang-switch button.active { background: #fff; border-color: #fff; color: #0277BD; }

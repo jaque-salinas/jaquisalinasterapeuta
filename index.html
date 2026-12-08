@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Jaqui Salinas Terapeuta - Terapias, psicología, desarrollo personal, mejora de marca, terapia familiar y de parejas.">
-  <title>Jaqui Salinas Terapeuta | Psicología & Desarrollo Personal</title>
+  <title data-i18n="pageTitle">Jaqui Salinas Terapeuta | Psicología &amp; Desarrollo Personal</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
 </head>
@@ -16,36 +16,40 @@
         <img src="images/logo.svg" alt="Logo JT - Jaqui Salinas Terapeuta" width="56" height="56">
         <div class="logo-text">
           <h1>Jaqui Salinas</h1>
-          <span>Terapeuta · Psicología & Crecimiento</span>
+          <span data-i18n="logo.sub">Terapeuta · Psicología &amp; Crecimiento</span>
         </div>
       </a>
       <nav class="nav">
-        <a href="#servicios">Servicios</a>
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#inspiracion">Inspiración</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#inspiracion" data-i18n="nav.inspiration">Inspiración</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+        <span class="lang-switch" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="es" class="active">ES</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="de">DE</button>
+          <button type="button" data-lang="pt">PT</button>
+          <button type="button" data-lang="zh">中文</button>
+        </span>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="hero-content">
-      <h2>Tu camino hacia el bienestar emocional y el crecimiento personal</h2>
-      <p class="tagline">Acompañamiento profesional en terapias individuales, de pareja, familiares y desarrollo de tu mejor versión.</p>
-      <p>
-        En un espacio seguro y confidencial, trabajo contigo para sanar, crecer y construir relaciones más sanas y auténticas. 
-        Desde la psicología hasta el desarrollo personal y la mejora de marca personal, cada proceso se adapta a ti.
-      </p>
+      <h2 data-i18n="hero.title">Tu camino hacia el bienestar emocional y el crecimiento personal</h2>
+      <p class="tagline" data-i18n="hero.tagline">Acompañamiento profesional en terapias individuales, de pareja, familiares y desarrollo de tu mejor versión.</p>
+      <p data-i18n="hero.text">En un espacio seguro y confidencial, trabajo contigo para sanar, crecer y construir relaciones más sanas y auténticas. Desde la psicología hasta el desarrollo personal y la mejora de marca personal, cada proceso se adapta a ti.</p>
       <div class="cta-group">
         <a href="https://wa.me/522221169215?text=Hola%20Jaqui%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n" class="btn btn-primary" target="_blank" rel="noopener">💬 WhatsApp</a>
-        <a href="#contacto" class="btn btn-secondary">Ver contacto</a>
-        <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+        <a href="#contacto" class="btn btn-secondary" data-i18n="hero.ctaContact">Ver contacto</a>
+        <a href="#servicios" class="btn btn-secondary" data-i18n="hero.ctaServices">Ver servicios</a>
       </div>
     </div>
     <div class="hero-photo">
       <div class="hero-photo-frame">
         <img src="images/psicologa-web.jpg" alt="Jaqui Salinas - Psicóloga y Terapeuta" width="420" height="560">
-        <div class="hero-photo-badge">Sanar es un acto de poder.</div>
+        <div class="hero-photo-badge" data-i18n="hero.badge">Sanar es un acto de poder.</div>
       </div>
     </div>
   </section>
@@ -54,18 +58,12 @@
     <div class="about-inner">
       <div class="about-photo-wrap">
       <img src="images/psicologa-circle.png" alt="Jaqui Salinas" class="about-photo" width="180" height="180">
-      <p class="photo-quote">“Una mujer que se conoce no se pierde: se encuentra a sí misma.”</p>
+      <p class="photo-quote" data-i18n="photo.quote">“Una mujer que se conoce no se pierde: se encuentra a sí misma.”</p>
     </div>
       <div class="about-text">
-        <h3>Hola, soy Jaqui Salinas</h3>
-        <p>
-          Psicóloga y terapeuta dedicada a acompañar a personas y parejas en su proceso de autoconocimiento, 
-          sanación emocional y construcción de vínculos más profundos y sanos.
-        </p>
-        <p>
-          Mi enfoque combina herramientas de la psicología clínica, el desarrollo personal y la terapia sistémica 
-          para ayudarte a encontrarte contigo mismo/a y, desde ahí, mejorar tus relaciones y tu proyecto de vida.
-        </p>
+        <h3 data-i18n="about.title">Hola, soy Jaqui Salinas</h3>
+        <p data-i18n="about.p1">Psicóloga y terapeuta dedicada a acompañar a personas y parejas en su proceso de autoconocimiento, sanación emocional y construcción de vínculos más profundos y sanos.</p>
+        <p data-i18n="about.p2">Mi enfoque combina herramientas de la psicología clínica, el desarrollo personal y la terapia sistémica para ayudarte a encontrarte contigo mismo/a y, desde ahí, mejorar tus relaciones y tu proyecto de vida.</p>
       </div>
     </div>
   </section>
@@ -73,38 +71,38 @@
   <div class="main-layout">
     <main>
       <section id="servicios">
-        <h2 class="section-title"><span>✦</span> Servicios</h2>
-        <p class="section-subtitle">Espacios de acompañamiento diseñados para cada necesidad</p>
+        <h2 class="section-title"><span>✦</span> <span data-i18n="services.title">Servicios</span></h2>
+        <p class="section-subtitle" data-i18n="services.subtitle">Espacios de acompañamiento diseñados para cada necesidad</p>
         <div class="services-grid">
           <article class="service-card">
             <div class="service-icon">🧠</div>
-            <h3>Terapias Psicológicas</h3>
-            <p>Procesos terapéuticos individuales orientados a la comprensión de tus emociones, patrones y desafíos actuales. Un espacio seguro para sanar y crecer.</p>
+            <h3 data-i18n="svc1.t">Terapias Psicológicas</h3>
+            <p data-i18n="svc1.d">Procesos terapéuticos individuales orientados a la comprensión de tus emociones, patrones y desafíos actuales. Un espacio seguro para sanar y crecer.</p>
           </article>
           <article class="service-card">
             <div class="service-icon">🌱</div>
-            <h3>Desarrollo Personal</h3>
-            <p>Herramientas prácticas y acompañamiento para potenciar tu autoconocimiento, autoestima, resiliencia y capacidad de vivir con mayor plenitud y sentido.</p>
+            <h3 data-i18n="svc2.t">Desarrollo Personal</h3>
+            <p data-i18n="svc2.d">Herramientas prácticas y acompañamiento para potenciar tu autoconocimiento, autoestima, resiliencia y capacidad de vivir con mayor plenitud y sentido.</p>
           </article>
           <article class="service-card">
             <div class="service-icon">✨</div>
-            <h3>Mejora de Marca Personal</h3>
-            <p>Trabajamos tu autenticidad, presencia y narrativa personal para que proyectes con coherencia quién eres, tanto en tu vida como en tu entorno profesional.</p>
+            <h3 data-i18n="svc3.t">Mejora de Marca Personal</h3>
+            <p data-i18n="svc3.d">Trabajamos tu autenticidad, presencia y narrativa personal para que proyectes con coherencia quién eres, tanto en tu vida como en tu entorno profesional.</p>
           </article>
           <article class="service-card">
             <div class="service-icon">👨‍👩‍👧‍👦</div>
-            <h3>Terapia Familiar</h3>
-            <p>Espacio para mejorar la comunicación, resolver conflictos y fortalecer los vínculos familiares desde una mirada sistémica y respetuosa.</p>
+            <h3 data-i18n="svc4.t">Terapia Familiar</h3>
+            <p data-i18n="svc4.d">Espacio para mejorar la comunicación, resolver conflictos y fortalecer los vínculos familiares desde una mirada sistémica y respetuosa.</p>
           </article>
           <article class="service-card">
             <div class="service-icon">💑</div>
-            <h3>Terapia de Parejas</h3>
-            <p>Acompañamiento para reconectar, mejorar la comunicación, sanar heridas y construir una relación más consciente, segura y amorosa.</p>
+            <h3 data-i18n="svc5.t">Terapia de Parejas</h3>
+            <p data-i18n="svc5.d">Acompañamiento para reconectar, mejorar la comunicación, sanar heridas y construir una relación más consciente, segura y amorosa.</p>
           </article>
           <article class="service-card">
             <div class="service-icon">🔍</div>
-            <h3>Encontrarse a Uno Mismo</h3>
-            <p>Procesos de introspección y autoconocimiento profundo para reconectar con tu esencia, valores y propósito de vida.</p>
+            <h3 data-i18n="svc6.t">Encontrarse a Uno Mismo</h3>
+            <p data-i18n="svc6.d">Procesos de introspección y autoconocimiento profundo para reconectar con tu esencia, valores y propósito de vida.</p>
           </article>
         </div>
       </section>
@@ -112,66 +110,66 @@
 
     <aside class="sidebar" id="inspiracion">
       <div class="sidebar-card">
-        <div class="sidebar-header"><span>📖</span> Inspiración & Reflexión</div>
+        <div class="sidebar-header"><span>📖</span> <span data-i18n="side.title">Inspiración &amp; Reflexión</span></div>
         <div class="quotes-list">
           <div class="quote-item">
-            <span class="quote-topic">Amor propio</span>
-            <p class="quote-text">«Amarse a uno mismo es el comienzo de un romance para toda la vida.»</p>
+            <span class="quote-topic" data-i18n="q1.topic">Amor propio</span>
+            <p class="quote-text" data-i18n="q1.text">«Amarse a uno mismo es el comienzo de un romance para toda la vida.»</p>
             <p class="quote-author">— Oscar Wilde</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Parejas</span>
-            <p class="quote-text">«La condición principal para el logro del amor es la superación del propio narcisismo.»</p>
+            <span class="quote-topic" data-i18n="q2.topic">Parejas</span>
+            <p class="quote-text" data-i18n="q2.text">«La condición principal para el logro del amor es la superación del propio narcisismo.»</p>
             <p class="quote-author">— Erich Fromm</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Encontrarse</span>
-            <p class="quote-text">«Quien “no encaja en el mundo”, está siempre cerca de encontrarse a sí mismo.»</p>
+            <span class="quote-topic" data-i18n="q3.topic">Encontrarse</span>
+            <p class="quote-text" data-i18n="q3.text">«Quien “no encaja en el mundo”, está siempre cerca de encontrarse a sí mismo.»</p>
             <p class="quote-author">— Hermann Hesse</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Superación</span>
-            <p class="quote-text">«Si crees que puedes o que no puedes, en ambos casos tienes razón.»</p>
+            <span class="quote-topic" data-i18n="q4.topic">Superación</span>
+            <p class="quote-text" data-i18n="q4.text">«Si crees que puedes o que no puedes, en ambos casos tienes razón.»</p>
             <p class="quote-author">— Henry Ford</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Parejas</span>
-            <p class="quote-text">«El amor inmaduro dice: “te quiero porque te necesito”. El amor maduro dice: “te necesito porque te quiero”.»</p>
+            <span class="quote-topic" data-i18n="q5.topic">Parejas</span>
+            <p class="quote-text" data-i18n="q5.text">«El amor inmaduro dice: “te quiero porque te necesito”. El amor maduro dice: “te necesito porque te quiero”.»</p>
             <p class="quote-author">— Erich Fromm</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Autoestima</span>
-            <p class="quote-text">«Nadie puede hacerte sentir inferior sin tu consentimiento.»</p>
+            <span class="quote-topic" data-i18n="q6.topic">Autoestima</span>
+            <p class="quote-text" data-i18n="q6.text">«Nadie puede hacerte sentir inferior sin tu consentimiento.»</p>
             <p class="quote-author">— Eleanor Roosevelt</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Amor propio</span>
-            <p class="quote-text">«Tú, tanto como cualquier otra persona en el universo entero, mereces tu amor y afecto.»</p>
+            <span class="quote-topic" data-i18n="q7.topic">Amor propio</span>
+            <p class="quote-text" data-i18n="q7.text">«Tú, tanto como cualquier otra persona en el universo entero, mereces tu amor y afecto.»</p>
             <p class="quote-author">— Buda</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Relaciones</span>
-            <p class="quote-text">«Cuando dos personalidades se encuentran es como mezclar dos sustancias químicas: si hay reacción, ambas se transforman.»</p>
+            <span class="quote-topic" data-i18n="q8.topic">Relaciones</span>
+            <p class="quote-text" data-i18n="q8.text">«Cuando dos personalidades se encuentran es como mezclar dos sustancias químicas: si hay reacción, ambas se transforman.»</p>
             <p class="quote-author">— Carl Gustav Jung</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Superación</span>
-            <p class="quote-text">«El éxito es ir de fracaso en fracaso sin perder el entusiasmo.»</p>
+            <span class="quote-topic" data-i18n="q9.topic">Superación</span>
+            <p class="quote-text" data-i18n="q9.text">«El éxito es ir de fracaso en fracaso sin perder el entusiasmo.»</p>
             <p class="quote-author">— Winston Churchill</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Encontrarse</span>
-            <p class="quote-text">«Lo más aterrador es aceptarse a uno mismo por completo.»</p>
+            <span class="quote-topic" data-i18n="q10.topic">Encontrarse</span>
+            <p class="quote-text" data-i18n="q10.text">«Lo más aterrador es aceptarse a uno mismo por completo.»</p>
             <p class="quote-author">— Carl Jung</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Parejas</span>
-            <p class="quote-text">«No llegamos a amar encontrando a una persona perfecta, sino aprendiendo a ver perfectamente a una persona imperfecta.»</p>
+            <span class="quote-topic" data-i18n="q11.topic">Parejas</span>
+            <p class="quote-text" data-i18n="q11.text">«No llegamos a amar encontrando a una persona perfecta, sino aprendiendo a ver perfectamente a una persona imperfecta.»</p>
             <p class="quote-author">— Sam Keen</p>
           </div>
           <div class="quote-item">
-            <span class="quote-topic">Crecimiento</span>
-            <p class="quote-text">«Y llegó el día en que el riesgo de permanecer dentro del capullo era más doloroso que el riesgo de florecer.»</p>
+            <span class="quote-topic" data-i18n="q12.topic">Crecimiento</span>
+            <p class="quote-text" data-i18n="q12.text">«Y llegó el día en que el riesgo de permanecer dentro del capullo era más doloroso que el riesgo de florecer.»</p>
             <p class="quote-author">— Anaïs Nin</p>
           </div>
         </div>
@@ -183,15 +181,15 @@
     <div class="footer-inner">
       <div>
         <h4>Jaqui Salinas Terapeuta</h4>
-        <p>Acompañamiento profesional en psicología, desarrollo personal, terapia familiar y de parejas. Un espacio seguro para tu bienestar emocional.</p>
+        <p data-i18n="foot.about">Acompañamiento profesional en psicología, desarrollo personal, terapia familiar y de parejas. Un espacio seguro para tu bienestar emocional.</p>
         <p style="margin-top: 1rem;">
           <img src="images/logo.svg" alt="Logo" width="48" height="48" style="background:white;border-radius:50%;padding:3px;">
         </p>
       </div>
       <div>
-        <h4>Contacto</h4>
+        <h4 data-i18n="foot.contact">Contacto</h4>
         <p class="contact-lines">
-          📍 <strong>Oficina:</strong><br>
+          📍 <strong data-i18n="foot.office">Oficina:</strong><br>
           Torre Inxignia, Atlixcáyotl 2210<br>
           Reserva Territorial Atlixcáyotl<br>
           Corredor Comercial Desarrollo Atlixcayotl<br>
@@ -203,12 +201,12 @@
         </p>
         <p style="margin-top: 1rem;">
           <a href="https://wa.me/522221169215?text=Hola%20Jaqui%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n" class="btn-whatsapp" target="_blank" rel="noopener">
-            💬 Contactar por WhatsApp
+            <span data-i18n="foot.wa">💬 Contactar por WhatsApp</span>
           </a>
         </p>
       </div>
       <div>
-        <h4>Sígueme</h4>
+        <h4 data-i18n="foot.follow">Sígueme</h4>
         <p class="social-links">
           <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a><br>
           <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><br>
@@ -216,14 +214,14 @@
           <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
         </p>
         <p style="margin-top: 1.2rem;">
-          <a href="#servicios">Servicios</a><br>
-          <a href="#sobre-mi">Sobre mí</a><br>
-          <a href="#inspiracion">Inspiración</a>
+          <a href="#servicios" data-i18n="nav.services">Servicios</a><br>
+          <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a><br>
+          <a href="#inspiracion" data-i18n="nav.inspiration">Inspiración</a>
         </p>
       </div>
     </div>
     <div class="footer-bottom">
-      © 2025 Jaqui Salinas Terapeuta · Todos los derechos reservados · Hecho con 💙
+      <span data-i18n="foot.bottom">© 2025 Jaqui Salinas Terapeuta · Todos los derechos reservados · Hecho con 💙</span>
     </div>
   </footer>
 
