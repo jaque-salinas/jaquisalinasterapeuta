@@ -30,11 +30,11 @@ body {
   background: linear-gradient(180deg, #E3F2FD 0%, #F5FBFF 180px, #FFFFFF 100%);
   line-height: 1.65;
   min-height: 100vh;
-  cursor: url("images/cursor-psi.png") 8 8, auto;
+  cursor: url("data:image/png;base64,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") 16 16, auto;
 }
 
 a, button, .btn, .nav a, .service-card, .quote-item {
-  cursor: url("images/cursor-psi.png") 8 8, pointer;
+  cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAHgElEQVR42u1Wa2wU1xk995vZ2dmHd722scHejW28CYYasHkUQkUa6vIIGFDblJRnaIsalUJDUEojlIaEBiEatRFSogqlIqQNpRBRQCWpRIJJgbZAnBBMoZga22Bs49fu7Hq8r5m5tz/wuIYEJUSN2h85v0ZzH9855/u+ey/wBf7HYOtf3r4pu7BwYvfV68fP1dYe+Ovht65Y3AJjDAAghEAgL5e2HXnLUvzZME0TKb0fQnAQIwzMgiUEPD4/GDGIdBob59QoN1pbjaH7AMD0+TUlFQ8+sLCoLDxL7+76BwOAed99dMojm545leyLo7W+fserT2/6cVtzS4YRQXAOh6Jg3LT7C7Jyc7JHVlZ+dfzMmdsgkc80LRy+dI3yvSqfdV8wc/LQm2ubz5072dcbiV44faYzlUzC3qOgqEhe+dyzW8u+POlJ1e/DgW0vVB/89Y5aBgDDQ0HHzw7s1w3D5N6cbDXafPW955csnRqLapwNYW/jm6t/WP2dDevfea+hKfVGfbOS7XHR94tzj2x/fF1NY2OjMWjvgHqX2802vv7a4cKxFXO1zq6Ex+NWtj6yJKul4XKKACCp95vpeF+Hw6mo8a6eeF64bPK0mpoJEAKMCABAkgRZUcCI0H69/fq59ggsLsAZKN8pp959Y9+GBcuWzidJguxw3CRABCEEpj40pzw4duxc7UZXXFFVdzqRjPfH+wwAIACIRaNC6+n5UHI4QBJRJp3m4cmTaobmjlsWTMOA4BxGcXj+nrOX0aknzenhIB+l8ONv//FgvSeQXQAhYBrGLY6VVVVWG5mMyYjJJElIaLHmeCRiAQDZCvuikSaSJAiAuGVRXtGIyTSQPwxYadtqckswBjT1aHxeZTk1vX1koyzLcLlUnyTLg/M45wCA3GBRFedcBgBJkhCP9P4znU4DjIHsPOla9BrRQMVaFlRvVtCpqgwA7PA0YGl2e8ufJhQOg6movot/O7X3/IkT9YvXPb6MGME0jMHcQwg4HA54AoGwZVmDqdQjWstN9QyyrSwV13vshZxzONyuQpfXQ8lEwrIVCc6Rl59Pj61Zs9URLDIvdWeZryxdsixY/fW5i9as/u2On2yoFEJAkqRB9U6Xi6leb5GwLDAAjBjSyURkwCaQrc7KGP1CgAOA4Byqy53n9vlkMAYwdpOAEFiz8aersoblVukSyUe3bA7HHKp7zOIVhzrPnz904p2jF3Fb17i8XklR1QLBOQAGIcCNZDJmj5P9ca2hoZ4xRowxsjjPOD0eBEeW5UMISLIMzjlGhIJyYTD4pXgixWtf3bWk7vjJ9uLVT9RZQuD3O3c9NyIY8tpESZIAAKFwWY43kO01LSsDBpIkorbGxrN2aokPFFn9iZNN8faOZsXtUoVpZgzDwMyVy7YQEcxMBiRJGFYw3K163MP+deb0S/tf3L6n4qlnd/fJznudxJERlii65558l8fDGBEs0wQAzHp0+dOmxQHTzEhORUlENe3s0WPnAYALARJCgDGGeDQqdm/ePE1mLOPy+byJWEwPjhu//LFfbF2Xk5dL3LLQH4un+/Vk9NCu114pXbHqiXSodDFSCS3gUuGUFYfX58tK6LrglgWf389+8PzPV5VOnbK2X9N0xev1upwq/WHzlqqujg7T7jDJrlYiQltzi978/gcvj6yoKM8vKR5nZAwUjho1Z9Ls2Qv8ebltRaGQ39T1do2DKXO/cUjr7EqoiuIZNzzAhnvUbqesiKRpdM349sNfe3jD+p3h+6f+yDJNZAWylejVq0d3PvnUlDO1te1ENFikbOiBYQ84nU5MX7hg9JQF89cXji5f4c72Kw7FCUmW0X369OvNHV3dx505a+NRjY8IeJWVE8oRCuTgWjwGcrvgdLmQSaWQ6I2YHVeu7Kl788+/PHHgYL2u62Jo8I8QGErCxsjRo13hyvHhkrEVX8krKX2gIDcn1B6NJQ9H0jMTiSRfWlVO80aV4kJnVyKiRdr0nt4Pb1xpOtZ66dKphroPLjVdvJi8094fS8DueUYEPnB4DP3v9flY2YzqCWz+ojo9Hk8tr7oPZcECde8Lv5rx7t59f9HjfeL2ICRJEJx/5FK7pQ2HQggxGJyIQJIEIgIYoS8WE71d3T1gBAcRODhMAcR6ejrjWkwIxm5dM3CPfFxwAP85Ce+EoWpIkgDG4PO4HcQAYoCTJAgAJMsyYwzstjWfBLrbJ5QQAn6nzP0uBSYX4BA38yiEuJPK/yoBAJAlYoU+D1KmhYzFh16Wny8BW2CrpsOnOuCUCNH+FIgxfAbxn8EBNrhIaIk0SgNZaOjW4JAI4vN2gDEGiQiMCEG/l2nJDBSZ0KEnUdfWA69D5hjoAHYXOaG7KT77SXbv5IkPJg0TPf0pmhjMp2OXryNdXPqQ/Ry7m2KUPhVLIhSEQo7C0hLPwu+tnFdYPft3f29sFQG3KvtdqhTyOs2zljpnTGnxlSxutMiKIpK6bn0aIuyTbBdCwO31sE37972fEwxWMUnC7lPn0RlPoDgnCxYXWDimBL85fYFLbg8tG18Gisean/nWorDW28vtPb7A/y3+DXARhKCnRK/AAAAAAElFTkSuQmCC") 16 16, pointer;
 }
 
 .header {
@@ -262,8 +262,8 @@ a, button, .btn, .nav a, .service-card, .quote-item {
 }
 
 .service-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-hover);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 44px rgba(2, 136, 209, 0.22);
 }
 
 .service-icon {
@@ -465,3 +465,36 @@ img { max-width: 100%; height: auto; }
 /* Frase motivacional bajo la foto de Sobre mí */
 .about-photo-wrap { text-align: center; max-width: 200px; }
 .photo-quote { font-style: italic; font-size: .88rem; color: #01579B; margin-top: .7rem; line-height: 1.45; }
+
+/* ---------- Animación cálida: flotación suave, reveal al hacer scroll y hover ---------- */
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.hero-photo-frame {
+  animation: heroFloat 6s ease-in-out infinite;
+  transition: box-shadow 0.3s ease;
+}
+.hero-photo-frame:hover {
+  animation-play-state: paused;
+  box-shadow: 0 18px 48px rgba(2, 136, 209, 0.28);
+}
+
+/* Reveal: la clase .reveal solo la añade script.js; sin JS todo queda visible */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible { opacity: 1; transform: none; }
+
+/* Elevación suave al pasar el cursor (citas, paneles) */
+.quote-item:hover { transform: translateX(4px); }
+.sidebar-card:hover, .about-inner:hover { box-shadow: 0 14px 44px rgba(2, 136, 209, 0.2); }
+
+/* Respeta a quien prefiere menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo-frame { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}
